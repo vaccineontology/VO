@@ -21,7 +21,7 @@
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:ncbitaxon="http://purl.obolibrary.org/obo/ncbitaxon#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/vo.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/vo/releases/2026-11-23/vo.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/vo/releases/2026-11-30/vo.owl"/>
         <protege:defaultLanguage>en</protege:defaultLanguage>
         <dc:contributor>Chris Mungall</dc:contributor>
         <dc:contributor>Erica Marcos</dc:contributor>
@@ -69,7 +69,7 @@
         <dc:subject xml:lang="en">An ontology in the domain of vaccine and vaccination</dc:subject>
         <dc:title xml:lang="en">Vaccine Ontology</dc:title>
         <terms:license rdf:resource="http://creativecommons.org/licenses/by/4.0/"/>
-        <owl:versionInfo>2026-11-23</owl:versionInfo>
+        <owl:versionInfo>2026-11-30</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -32476,6 +32476,7 @@ Reference: http://www.violinet.org/vaxquery/vaccine_detail.php?c_vaccine_id=157&
         <obo:IAO_0000118>B. abortus RB51</obo:IAO_0000118>
         <obo:IAO_0000118>Brucella RB-51</obo:IAO_0000118>
         <obo:IAO_0000118>Brucella RB51</obo:IAO_0000118>
+        <obo:IAO_0000118>Brucella abortus vaccine RB51</obo:IAO_0000118>
         <obo:IAO_0000118>SRB51 </obo:IAO_0000118>
         <obo:IAO_0000119>PMID:10534009</obo:IAO_0000119>
         <obo:IAO_0000119>PMID:11193615</obo:IAO_0000119>
@@ -32513,12 +32514,12 @@ Reference: http://www.violinet.org/vaxquery/vaccine_detail.php?c_vaccine_id=157&
     <!-- http://purl.obolibrary.org/obo/VO_0000022 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/VO_0000022">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VO_0000643"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VO_0001134"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VO_0001466"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/VO_0000208"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/VO_0000630"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -32554,13 +32555,14 @@ Reference: http://www.violinet.org/vaxquery/vaccine_detail.php?c_vaccine_id=157&
         <obo:IAO_0000115>A live attenuated Brucella abortus vaccine that is licensed and used in many countries.</obo:IAO_0000115>
         <obo:IAO_0000117>Oliver He</obo:IAO_0000117>
         <obo:IAO_0000118>Brucella S19</obo:IAO_0000118>
+        <obo:IAO_0000118>Brucella abortus vaccine strain 19</obo:IAO_0000118>
         <obo:IAO_0000118>Brucella strain-19</obo:IAO_0000118>
         <obo:IAO_0000119>PMID:11058778</obo:IAO_0000119>
         <obo:IAO_0000119>PMID:8039890</obo:IAO_0000119>
         <obo:VO_0001818>109</obo:VO_0001818>
         <oboInOwl:hasDbXref>VIOLIN: https://violinet.org/vaxquery/vaccine_detail.php?c_vaccine_id=109</oboInOwl:hasDbXref>
         <oboInOwl:inSubset>vaccine</oboInOwl:inSubset>
-        <rdfs:label>live attenuated Brucella abortus strain 19 vaccine</rdfs:label>
+        <rdfs:label>licensed live attenuated Brucella abortus strain 19 vaccine</rdfs:label>
     </owl:Class>
     
 
@@ -52605,6 +52607,7 @@ However, even this may not be comprehensive. </rdfs:comment>
         <obo:IAO_0000117>Oliver He</obo:IAO_0000117>
         <obo:IAO_0000118>Brucella melitensis Rev 1</obo:IAO_0000118>
         <obo:IAO_0000118>Brucella melitensis Rev. 1B. melitensis strain Rev. 1</obo:IAO_0000118>
+        <obo:IAO_0000118>Brucella melitensis strain Rev. 1 vaccine</obo:IAO_0000118>
         <obo:IAO_0000119>PMID:13416171</obo:IAO_0000119>
         <obo:VO_0001818>110</obo:VO_0001818>
         <oboInOwl:hasDbXref>VIOLIN: https://violinet.org/vaxquery/vaccine_detail.php?c_vaccine_id=110</oboInOwl:hasDbXref>
@@ -52927,6 +52930,7 @@ However, even this may not be comprehensive. </rdfs:comment>
         <obo:IAO_0000118> B. suis strain 2</obo:IAO_0000118>
         <obo:IAO_0000118>Brucella suis S2</obo:IAO_0000118>
         <obo:IAO_0000118>Brucella suis strain 2 </obo:IAO_0000118>
+        <obo:IAO_0000118>Brucella suis strain 2 vaccine</obo:IAO_0000118>
         <obo:IAO_0000119>PMID:3541425</obo:IAO_0000119>
         <obo:VO_0001818>447</obo:VO_0001818>
         <oboInOwl:hasDbXref>VIOLIN: https://violinet.org/vaxquery/vaccine_detail.php?c_vaccine_id=447</oboInOwl:hasDbXref>
