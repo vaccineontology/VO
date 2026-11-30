@@ -419,6 +419,7 @@
         <obo:IAO_0000118>B. abortus RB51</obo:IAO_0000118>
         <obo:IAO_0000118>Brucella RB-51</obo:IAO_0000118>
         <obo:IAO_0000118>Brucella RB51</obo:IAO_0000118>
+        <obo:IAO_0000118>Brucella abortus vaccine RB51</obo:IAO_0000118>
         <obo:IAO_0000118>SRB51 </obo:IAO_0000118>
         <obo:IAO_0000119>PMID:10534009</obo:IAO_0000119>
         <obo:IAO_0000119>PMID:11193615</obo:IAO_0000119>
@@ -458,7 +459,7 @@
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/VO_0000208"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/VO_0000630"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -494,11 +495,12 @@
         <obo:IAO_0000115>A live attenuated Brucella abortus vaccine that is licensed and used in many countries.</obo:IAO_0000115>
         <obo:IAO_0000117>Oliver He</obo:IAO_0000117>
         <obo:IAO_0000118>Brucella S19</obo:IAO_0000118>
+        <obo:IAO_0000118>Brucella abortus vaccine strain 19</obo:IAO_0000118>
         <obo:IAO_0000118>Brucella strain-19</obo:IAO_0000118>
         <obo:IAO_0000119>PMID:11058778</obo:IAO_0000119>
         <obo:IAO_0000119>PMID:8039890</obo:IAO_0000119>
         <oboInOwl:inSubset>vaccine</oboInOwl:inSubset>
-        <rdfs:label>live attenuated Brucella abortus strain 19 vaccine</rdfs:label>
+        <rdfs:label>licensed live attenuated Brucella abortus strain 19 vaccine</rdfs:label>
     </owl:Class>
     
 
@@ -2019,6 +2021,7 @@
         <obo:IAO_0000117>Oliver He</obo:IAO_0000117>
         <obo:IAO_0000118>Brucella melitensis Rev 1</obo:IAO_0000118>
         <obo:IAO_0000118>Brucella melitensis Rev. 1B. melitensis strain Rev. 1</obo:IAO_0000118>
+        <obo:IAO_0000118>Brucella melitensis strain Rev. 1 vaccine</obo:IAO_0000118>
         <obo:IAO_0000119>PMID:13416171</obo:IAO_0000119>
         <oboInOwl:inSubset>vaccine</oboInOwl:inSubset>
         <rdfs:label>licensed live attenuated Brucella melitensis strain Rev. 1 vaccine</rdfs:label>
@@ -2164,6 +2167,7 @@
         <obo:IAO_0000118> B. suis strain 2</obo:IAO_0000118>
         <obo:IAO_0000118>Brucella suis S2</obo:IAO_0000118>
         <obo:IAO_0000118>Brucella suis strain 2 </obo:IAO_0000118>
+        <obo:IAO_0000118>Brucella suis strain 2 vaccine</obo:IAO_0000118>
         <obo:IAO_0000119>PMID:3541425</obo:IAO_0000119>
         <oboInOwl:inSubset>vaccine</oboInOwl:inSubset>
         <rdfs:label>licensed live attenuated Brucella suis strain 2 vaccine</rdfs:label>
